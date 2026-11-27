@@ -1,0 +1,12 @@
+fn fixed_record(x: Reading) {
+  match x {
+    core::Stable => "stable"
+    core::Transient(0..2) => "transient"
+  }
+}
+fn frozen_route(x: Report) {
+  match x {
+    core::Normal(_) => "known"
+    core::Spill(_) => "known"
+  }
+}

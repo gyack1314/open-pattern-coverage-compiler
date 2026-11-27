@@ -1,0 +1,29 @@
+{
+  "fixed": {
+    "members": [
+      "core::Normal",
+      "core::Spill"
+    ],
+    "sealed": true
+  },
+  "extension": {
+    "members": [
+      "core::Normal",
+      "core::Spill",
+      "coastal::Spill"
+    ],
+    "sealed": false
+  },
+  "load_after_boot": "mobile::Burst",
+  "functions": {
+    "count_check": {
+      "effect": "append_call_label"
+    },
+    "trusted_attempt": {
+      "effect": "append_view",
+      "rejects": [
+        9
+      ]
+    }
+  }
+}

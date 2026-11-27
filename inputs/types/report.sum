@@ -1,0 +1,5 @@
+type Report open
+variant core::Normal(value: Int[0..100]) belongs Report
+variant core::Spill(samples: Int[0..12]) belongs Report
+variant coastal::Spill(cause: Text) belongs Report
+type Reading closed = core::Stable | core::Transient(value: Int[0..3])

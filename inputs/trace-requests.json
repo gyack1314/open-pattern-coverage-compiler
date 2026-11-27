@@ -1,0 +1,28 @@
+{
+  "cases": [
+    [
+      "core::Normal",
+      47
+    ],
+    [
+      "core::Normal",
+      88
+    ],
+    [
+      "core::Spill",
+      9
+    ],
+    [
+      "coastal::Spill",
+      "foam"
+    ],
+    [
+      "core::Transient",
+      3
+    ],
+    [
+      "mobile::Burst",
+      11
+    ]
+  ]
+}

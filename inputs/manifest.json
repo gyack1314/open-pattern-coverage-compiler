@@ -1,0 +1,9 @@
+{
+  "files": {
+    "deployments.json": "d37b326a71ee7b38f34cebf2fc15c87ec7a3c7006e5eb276153801e426061a42",
+    "programs/frozen.match": "b9b8313b1527b7a41d5ef871c4e40b166ea536c8f0fbd939b1ef8169043a0261",
+    "programs/inspection.match": "b0e25a9a615937d380d5f741c5de65b21bf6883a5345679d707f127a456ae0a3",
+    "trace-requests.json": "1fa32afd602701aa41b824e78f236c55e9c7faf52c0115cc5bc3325beb36da5f",
+    "types/report.sum": "e7509d978660b04cc5d5090f3ece2d27c8fab6308da07bc60df543a74ff53c74"
+  }
+}

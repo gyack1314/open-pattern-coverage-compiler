@@ -1,0 +1,10 @@
+fn route(x: Report) {
+  match x {
+    core::Normal(v) if count_check("fast", v < 50) => "normal"
+    core::Normal(0..90) if count_check("low", true) => "watch"
+    core::Normal(50..100) => "review"
+    core::Spill(n) via trusted_attempt(n) => "core_spill"
+    coastal::Spill(cause) => "coast"
+    _ => "external"
+  }
+}
